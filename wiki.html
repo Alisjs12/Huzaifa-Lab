@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>الموسوعة التقنية | مختبر حذيفة الذيب</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Orbitron:wght@600;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root { --cyan: #00f2ff; --purple: #bc13fe; --bg: #020205; --card-bg: rgba(255, 255, 255, 0.03); }
+        
+        body { background: var(--bg); color: #fff; font-family: 'Cairo', sans-serif; overflow-x: hidden; }
+
+        .wiki-header {
+            padding: clamp(40px, 10vh, 80px) 15px;
+            text-align: center;
+            background: radial-gradient(circle at center, #0a0a1a 0%, var(--bg) 100%);
+            border-bottom: 1px solid rgba(0, 242, 255, 0.1);
+        }
+
+        .section-title {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--cyan);
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            border-right: 4px solid var(--purple);
+            padding-right: 15px;
+            font-size: clamp(1.1rem, 4vw, 1.6rem);
+        }
+
+        .tech-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 20px;
+            padding: clamp(15px, 3vw, 25px);
+            height: 100%;
+            transition: 0.3s;
+        }
+        .tech-card:hover { border-color: var(--cyan); background: rgba(0, 242, 255, 0.02); }
+
+        /* تكييف الصور للموبايل */
+        .tech-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 15px 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .table-responsive { 
+            border-radius: 15px; 
+            border: 1px solid rgba(255,255,255,0.1);
+            overflow-x: auto;
+        }
+        
+        .table { margin-bottom: 0; color: #fff; font-size: 0.9rem; min-width: 400px; }
+
+        .tip-box {
+            background: rgba(188, 19, 254, 0.08);
+            border-right: 4px solid var(--purple);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        .nav-back {
+            position: fixed; top: 15px; left: 15px; z-index: 1000;
+            background: var(--cyan); color: #000; width: 40px; height: 40px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 0 15px rgba(0,242,255,0.3); text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="nav-back"><i class="fas fa-home"></i></a>
+
+    <header class="wiki-header">
+        <h1 class="fw-900 orbitron mb-2" style="font-size: clamp(1.8rem, 8vw, 3.5rem);">WIKI_TECH</h1>
+        <p class="text-info opacity-75 small px-3">المرجع الهندسي الأول من مختبر المهندس حذيفة الذيب</p>
+    </header>
+
+    <div class="container py-4 py-md-5">
+        
+        <h2 class="section-title">01_SCREEN_TECH</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-md-6">
+                <div class="tech-card">
+                    <h5 class="text-info mb-3"><i class="fas fa-tv me-2"></i> تقنيات العرض الذكية</h5>
+                    <p class="small opacity-75 text-justify">في صيانة الهواتف، نفهم أن الشاشة ليست مجرد زجاج، بل طبقات تقنية معقدة تختلف في استهلاك الطاقة ودقة الألوان.</p>
+                    <ul class="small mt-3">
+                        <li class="mb-2"><b>IPS/LCD:</b> إضاءة خلفية مستمرة، ألوان واقعية، تكلفة صيانة منخفضة.</li>
+                        <li><b>OLED/AMOLED:</b> إضاءة ذاتية لكل بكسل، سواد مثالي، موفرة جداً للطاقة.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="col-12">
+                <div class="tech-card border-info border-opacity-25">
+                    <h5 class="text-warning mb-3">مقارنة المهندس: SOFT vs HARD OLED</h5>
+                    
+                    <div class="table-responsive">
+                        <table class="table table-dark table-hover text-center align-middle">
+                            <thead class="table-secondary text-dark">
+                                <tr>
+                                    <th>الميزة التقنية</th>
+                                    <th>SOFT (أصلي)</th>
+                                    <th>HARD (تجاري)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>الركيزة الأساسية</td><td class="text-info">بلاستيك مرن</td><td class="text-danger">زجاج صلب</td></tr>
+                                <tr><td>مقاومة الصدمات</td><td>عالية جداً</td><td>منخفضة (سهل الكسر)</td></tr>
+                                <tr><td>حجم الحواف</td><td>نفس الوكالة</td><td>حواف أكبر قليلاً</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">02_LOGIC_BOARD</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-lg-6">
+                <div class="tech-card">
+                    <h5 class="text-danger mb-3"><i class="fas fa-microchip me-2"></i> المجهر الإلكتروني (Micro-Soldering)</h5>
+                    
+                    <p class="small opacity-75">في مختبر حذيفة، نتعامل مع مسارات لا تُرى بالعين المجردة. نستخدم أسلاك توصيل (Jumpers) بقطر 0.02mm لإعادة إحياء البوردات المتضررة من السوائل أو الصدمات.</p>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6">
+                <div class="tech-card">
+                    <h5 class="text-cyan mb-3"><i class="fas fa-layer-group me-2"></i> فصل الطبقات (Sandwich Boards)</h5>
+                    <p class="small opacity-75">الأجهزة الحديثة (من iPhone X فما فوق) تأتي بطبقتين من البورد. نقوم بفصلهما باستخدام منصات تسخين دقيقة لإصلاح أعطال الشبكة والـ Wi-Fi دون التأثير على المعالج.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">03_BATTERY_CARE</h2>
+        <div class="row g-3 text-center mb-5">
+            <div class="col-12">
+                <div class="tip-box text-start">
+                    <h6 class="text-purple fw-bold mb-3"><i class="fas fa-lightbulb me-2"></i> كيف تحافظ على عمر بطارية جهازك؟</h6>
+                    <ul class="small mb-0">
+                        <li class="mb-2">تجنب الشحن السريع غير الأصلي؛ لأنه يرفع حرارة الـ IC ويقلل كفاءة الخلايا.</li>
+                        <li class="mb-2">حافظ على نسبة الشحن بين 20% و 80% لإطالة عدد دورات الشحن (Cycle Count).</li>
+                        <li>عند ملاحظة انتفاخ بسيط، توجه فوراً للمختبر لتجنب كسر الشاشة من الداخل.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="py-4 text-center border-top border-secondary border-opacity-10">
+        <p class="small opacity-50 mb-0">مختبر حذيفة الذيب - صرمان © 2025</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
